@@ -1,2 +1,7 @@
 // Tables are defined here and re-exported for drizzle-kit and consumers.
-export {};
+export * from "./table/media.table";
+export * from "./table/user.table";
+export * from "./table/user-avatar.table";
+export * from "./relations/user-media.relations";
+export * from "./relations/media-user-avatar.relations";
+export * from "./relations/user-user-avatar.relations";
