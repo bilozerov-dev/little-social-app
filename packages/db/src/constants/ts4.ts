@@ -1,0 +1,2 @@
+export const TS4_HOUSEHOLD_SIMS_COUNT_LOW = 1;
+export const TS4_HOUSEHOLD_SIMS_COUNT_HIGH = 8;

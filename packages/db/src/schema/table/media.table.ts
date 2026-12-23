@@ -11,6 +11,7 @@ import { createdAtFactory, updatedAtFactory } from "../column/timestamp.column";
 import { users } from "./user.table";
 import { sql } from "drizzle-orm";
 import { statusEnumFactory } from "../column/status.column";
+import { objectKeyFactory } from "../column/object-key.column";
 
 export const mediaStatusEnum = statusEnumFactory("media_status");
 
@@ -18,7 +19,7 @@ export const media = pgTable(
   "media",
   {
     id: idFactory(),
-    object_key: varchar({ length: 1024 }).notNull().unique(),
+    object_key: objectKeyFactory(),
     mime_type: varchar({ length: 100 }).notNull(),
     status: mediaStatusEnum().notNull().default("pending"),
     owner_id: idFormatFactory()

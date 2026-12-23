@@ -6,6 +6,9 @@ export * from "./table/post.table";
 export * from "./table/post-media.table";
 export * from "./table/post-like.table";
 export * from "./table/follow.table";
+export * from "./table/ts4-resource.table";
+export * from "./table/ts4-household.table";
+export * from './table/ts4-sim.table'
 export * from "./relations/user-media.relations";
 export * from "./relations/media-user-avatar.relations";
 export * from "./relations/user-user-avatar.relations";
@@ -15,3 +18,6 @@ export * from "./relations/user-post-like.relations";
 export * from "./relations/post-post-like.relations";
 export * from "./relations/post-post-media.relations";
 export * from "./relations/user-follower.relations";
+export * from "./relations/ts4-household-media.relations";
+export * from "./relations/ts4-household-ts4-resource.relations";
+export * from "./relations/user-ts4-household.relations";
